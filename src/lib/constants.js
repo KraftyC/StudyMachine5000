@@ -1,12 +1,13 @@
 export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Chapter1, Chapter2, ... ] }}}
   BSCN9300: {
     "Final Exam": {
-      "Pharmacology for Canadian Health Care Practice": [ "3 - Legal & Ethical Considerations", "26 - Diuretic Drugs", "27 - Antidysrhythmic Drugs", "28 - Coagulation Modifier Drugs", "33 - Antidiabetic Drugs", "37 - Antihistamines, Decongestants, Antitussives, & Expectorants", "38 - Respiratory Drugs", "39 - Acid-Controlling Drugs", "40 - Antidiarrheal Drugs & Laxatives", "41 - Antiemetic & Antinausea Drugs", "43 - Antibiotics Part 1: Sulfonamides, Penicillins, Cephalosporins, Macrolides, & Tetracyclines", "44 - Antibiotics Part 2: Aminoglycosides, Fluoroquinolones, & Other Drugs", "49 - Anti-Inflammatory & Antigout Drugs" ]
+      "Pharmacology for Canadian Health Care Practice": [ "3 - Legal & Ethical Considerations", "26 - Diuretic Drugs", "27 - Antidysrhythmic Drugs", "28 - Coagulation Modifier Drugs", "33 - Antidiabetic Drugs", "43 - Antibiotics Part 1: Sulfonamides, Penicillins, Cephalosporins, Macrolides, & Tetracyclines", "49 - Anti-Inflammatory & Antigout Drugs" ]
     }
   },
   BSCN9310: {
     "Unit Test #2": {
-      "Understanding Pathophysiology": [ "19 - Alterations of Hormonal Regulation", "21 - Alterations of Hematological Function", "27 - Alterations of Pulmonary Function", "28 - Developmental Alterations of Pulmonary Function" ]
+      "Understanding Pathophysiology": [ "19 - Alterations of Hormonal Regulation", "21 - Alterations of Hematological Function", "27 - Alterations of Pulmonary Function", "28 - Developmental Alterations of Pulmonary Function" ],
+      "Presentations": [ "Amyotrophic Lateral Sclerosis (ALS)", "Cerebrovascular Disease", "Heart Failure", "Multiple Sclerosis (MS)" ]
     } 
   },
   BSCN9320: {
@@ -24,7 +25,8 @@ export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Cha
   },
   BSCN9370: {
     "Final Exam": { 
-      "Medical-Surgical Nursing in Canada": [ "27 - Nursing Management: Burns", "30 - Nursing Management: Lower Respiratory Conditions", "31 - Nursing Management: Obstructive Pulmonary Diseases", "35 - Nursing Management: Hypertension", "36 - Nursing Management: Coronary Artery Disease & Acute Coronary Syndrome", "37 - Nursing Management: Heart Failure", "44 - Nursing Management: Upper Gastrointestinal Conditions", "45 - Nursing Management: Lower Gastrointestinal Conditions", "46 - Nursing Management: Liver, Pancreas, & Biliary Tract Conditions", "48 - Nursing Management: Renal & Urological Conditions", "49 - Nursing Management: Acute Kidney Injury & Chronic Kidney Disease" ]
+      "Medical-Surgical Nursing in Canada": [ "27 - Nursing Management: Burns", "30 - Nursing Management: Lower Respiratory Conditions", "31 - Nursing Management: Obstructive Pulmonary Diseases", "35 - Nursing Management: Hypertension", "36 - Nursing Management: Coronary Artery Disease & Acute Coronary Syndrome", "37 - Nursing Management: Heart Failure", "44 - Nursing Management: Upper Gastrointestinal Conditions", "45 - Nursing Management: Lower Gastrointestinal Conditions", "46 - Nursing Management: Liver, Pancreas, & Biliary Tract Conditions", "48 - Nursing Management: Renal & Urological Conditions", "49 - Nursing Management: Acute Kidney Injury & Chronic Kidney Disease" ],
+      "Presentations": [ "Tuberculosis", "COPD", "Asthma", "Cystic Fibrosis", "Pancreatitis", "Cholecystitis", "Hiatal Hernia", "Acute Pyelonephritis", "Interstitial Cystitis", "Urethral Diverticula" ]
     } 
   }
 }
