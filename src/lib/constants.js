@@ -26,7 +26,7 @@ export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Cha
   BSCN9370: {
     "Final Exam": { 
       "Medical-Surgical Nursing in Canada": [ "27 - Nursing Management: Burns", "30 - Nursing Management: Lower Respiratory Conditions", "31 - Nursing Management: Obstructive Pulmonary Diseases", "35 - Nursing Management: Hypertension", "36 - Nursing Management: Coronary Artery Disease & Acute Coronary Syndrome", "37 - Nursing Management: Heart Failure", "44 - Nursing Management: Upper Gastrointestinal Conditions", "45 - Nursing Management: Lower Gastrointestinal Conditions", "46 - Nursing Management: Liver, Pancreas, & Biliary Tract Conditions", "48 - Nursing Management: Renal & Urological Conditions", "49 - Nursing Management: Acute Kidney Injury & Chronic Kidney Disease" ],
-      "Presentations": [ "Tuberculosis", "COPD", "Asthma", "Cystic Fibrosis", "Pancreatitis", "Cholecystitis", "Hiatal Hernia", "Acute Pyelonephritis", "Interstitial Cystitis", "Urethral Diverticula" ]
+      "Presentations": [ "Tuberculosis", "COPD", "Asthma", "Cystic Fibrosis", "Pancreatitis", "Ulcerative Colitis","Cholecystitis", "Hiatal Hernia", "Acute Pyelonephritis", "Interstitial Cystitis", "Urethral Diverticula" ]
     } 
   }
 }
