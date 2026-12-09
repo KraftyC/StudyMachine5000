@@ -1,7 +1,7 @@
 export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Chapter1, Chapter2, ... ] }}}
   BSCN9300: {
     "Final Exam": {
-      "Pharmacology for Canadian Health Care Practice": [ "3 - Legal & Ethical Considerations", "26 - Diuretic Drugs", "27 - Antidysrhythmic Drugs", "28 - Coagulation Modifier Drugs", "33 - Antidiabetic Drugs", "43 - Antibiotics Part 1: Sulfonamides, Penicillins, Cephalosporins, Macrolides, & Tetracyclines", "49 - Anti-Inflammatory & Antigout Drugs" ]
+      "Pharmacology for Canadian Health Care Practice": [ "3 - Legal & Ethical Considerations", "26 - Diuretic Drugs", "27 - Antidysrhythmic Drugs", "28 - Coagulation Modifier Drugs", "33 - Antidiabetic Drugs", "39 - Acid-Controlling Drugs", "43 - Antibiotics Part 1: Sulfonamides, Penicillins, Cephalosporins, Macrolides, & Tetracyclines", "49 - Anti-Inflammatory & Antigout Drugs" ]
     }
   },
   BSCN9310: {
