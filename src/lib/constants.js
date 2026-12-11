@@ -7,7 +7,7 @@ export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Cha
   BSCN9310: {
     "Unit Test #2": {
       "Understanding Pathophysiology": [ "19 - Alterations of Hormonal Regulation", "21 - Alterations of Hematological Function", "27 - Alterations of Pulmonary Function", "28 - Developmental Alterations of Pulmonary Function" ],
-      "Presentations": [ "Amyotrophic Lateral Sclerosis (ALS)", "Cerebrovascular Disease", "Heart Failure", "Multiple Sclerosis (MS)" ]
+      "Presentations": [ "Amyotrophic Lateral Sclerosis (ALS)", "Cerebrovascular Disease", "COPD (Chronic Obstructive Pulmonary Disorder)", "Diabetic Ketoacidosis", "Heart Failure", "Leukemia", "Lymphoma", "Multiple Sclerosis (MS)" ]
     } 
   },
   BSCN9320: {
