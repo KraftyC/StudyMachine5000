@@ -24,8 +24,8 @@ code {
 
 .rationale-modal .modal-dialog,
 .rationale-modal .modal-content {
-  max-height: calc(100vh - 1rem);
-  max-height: calc(100dvh - 1rem);
+  max-height: calc(100vh - var(--bs-modal-margin) * 2);
+  max-height: calc(100dvh - var(--bs-modal-margin) * 2);
 }
 
 .rationale-modal .modal-body {

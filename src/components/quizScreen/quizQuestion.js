@@ -64,17 +64,19 @@ export default function QuizQuestion({ question, selection, setSelection, nextQu
       </Button>
     </Row>}
     {selection && <Row>
-      <Col xs={4}>
+      <Col xs={question.Rationale === "" ? 6 : 4}>
         <Button onClick={() => setShowModal("blacklist")} variant="outline-danger" className="fw-bold text-center p-3 mt-4 w-100">
           Blacklist
         </Button>
       </Col>
-      <Col xs={4}>
-        <Button onClick={() => setShowModal("rationale")} variant="outline-warning" className="fw-bold text-center p-3 mt-4 w-100">
-          Rationale
-        </Button>
-      </Col>
-      <Col xs={4}>
+      {question.Rationale !== "" && (
+        <Col xs={4}>
+          <Button onClick={() => setShowModal("rationale")} variant="outline-warning" className="fw-bold text-center p-3 mt-4 w-100">
+            Rationale
+          </Button>
+        </Col>
+      )}
+      <Col xs={question.Rationale === "" ? 6 : 4}>
         <Button onClick={nextQuestionHandler} variant="primary" className="fw-bold text-center p-3 mt-4 w-100">
           Next
         </Button>
