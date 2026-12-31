@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Button, Col,Row } from "react-bootstrap";
 import { shuffleArray } from "../../lib/helperFunctions";
 import ConfirmBlacklistModal from "../shared/confirmBlacklistModal";
+import RationaleModal from "../shared/rationaleModal";
 
 export default function QuizQuestion({ question, selection, setSelection, nextQuestionHandler }) {
   const isSata = question.Answer.length > 1;
@@ -63,22 +64,32 @@ export default function QuizQuestion({ question, selection, setSelection, nextQu
       </Button>
     </Row>}
     {selection && <Row>
-      <Col xs={6}>
-        <Button onClick={() => setShowModal(true)} variant="outline-warning" className="fw-bold text-center p-3 mt-4 w-100">
+      <Col xs={4}>
+        <Button onClick={() => setShowModal("blacklist")} variant="outline-danger" className="fw-bold text-center p-3 mt-4 w-100">
           Blacklist
         </Button>
       </Col>
-      <Col xs={6}>
+      <Col xs={4}>
+        <Button onClick={() => setShowModal("rationale")} variant="outline-warning" className="fw-bold text-center p-3 mt-4 w-100">
+          Rationale
+        </Button>
+      </Col>
+      <Col xs={4}>
         <Button onClick={nextQuestionHandler} variant="primary" className="fw-bold text-center p-3 mt-4 w-100">
           Next
         </Button>
       </Col>
     </Row>}
     <ConfirmBlacklistModal 
-      show={showModal}
+      show={showModal === "blacklist"}
       onHide={() => setShowModal(false)}
       onSave={() => { setShowModal(false); nextQuestionHandler(); }}
       question={question}
+    />
+    <RationaleModal
+      show={showModal === "rationale"}
+      onHide={() => setShowModal(false)}
+      rationale={question.Rationale}
     />
   </>);
 }

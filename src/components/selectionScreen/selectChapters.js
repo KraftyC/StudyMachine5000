@@ -9,7 +9,7 @@ import DeleteBlacklistButton from "../shared/deleteBlacklistButton";
 export default function SelectChapters({ isEditBlacklist }) {
   const qCtx = useContext(QContext);
   const { Get, RemoveChapter } = useBlacklist();
-  const groupName = CHAPTER_GROUPS[qCtx.selection.courseCode] ? Object.keys(CHAPTER_GROUPS[qCtx.selection.courseCode])[0] : null;
+  const groupNames = Object.keys(CHAPTER_GROUPS[qCtx.selection.courseCode] || {});
   const [availableChapters, setAvailableChapters] = useState([]); // [{ textbook, chapter, origins }]
   const [editModal, setEditModal] = useState(null);
 
@@ -29,7 +29,7 @@ export default function SelectChapters({ isEditBlacklist }) {
     }
   }
 
-  function selectGroupHandler() {
+  function selectGroupHandler(groupName) {
     if (isExactGroupSelection(qCtx.selection.chapters, qCtx.selection.courseCode, groupName)) {
       qCtx.setSelection(p => ({ ...p, chapters: [], mode: null, origins: [], quantity: null }));
       return;
@@ -47,8 +47,8 @@ export default function SelectChapters({ isEditBlacklist }) {
     qCtx.setSelection(p => ({ ...p, chapters: findAvailableChapters(groupQuestions), mode: null, origins: [], quantity: null }));
   }
 
-  function buttonVariant(chapter, isGroup = false) {
-    if (isGroup)
+  function buttonVariant(chapter, groupName = null) {
+    if (groupName !== null)
       return isExactGroupSelection(qCtx.selection.chapters, qCtx.selection.courseCode, groupName) ? "info" : "secondary";
     else
       return qCtx.selection.chapters.find(c => c.textbook === chapter.textbook && c.chapter === chapter.chapter) ? "info" : "secondary";
@@ -60,11 +60,11 @@ export default function SelectChapters({ isEditBlacklist }) {
 
   return (<>
     <Row className="text-center fw-bold fs-5 px-3 pt-2 justify-content-center">Select Chapters:</Row>
-    {(!isEditBlacklist && groupName !== null) && <Row className="my-3">
-      <Button onClick={selectGroupHandler} variant={buttonVariant(null, true)} className="d-flex justify-content-between px-3 py-2">
+    {(!isEditBlacklist && groupNames.length > 0) && groupNames.map(groupName => <Row key={groupName} className="my-3">
+      <Button onClick={() => selectGroupHandler(groupName)} variant={buttonVariant(null, groupName)} className="d-flex justify-content-between px-3 py-2">
         <div className="text-start fw-bold">{groupName}</div>
       </Button>
-    </Row>}
+    </Row>)}
     {uniqueTextbooks(availableChapters).map(textbook => (<React.Fragment key={textbook}>
       <Row className="fst-italic fs-6 px-3 py-2">{textbook}</Row>
       {availableChapters.filter(chapter => chapter.textbook === textbook).map(chapter => (

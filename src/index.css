@@ -21,3 +21,14 @@ code {
 .btn-close{
   --bs-btn-close-color: #fff;
 }
+
+.rationale-modal .modal-dialog,
+.rationale-modal .modal-content {
+  max-height: calc(100vh - 1rem);
+  max-height: calc(100dvh - 1rem);
+}
+
+.rationale-modal .modal-body {
+  min-height: 0;
+  overflow-y: auto;
+}

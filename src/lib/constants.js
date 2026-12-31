@@ -31,5 +31,4 @@ export const CHAPTER_GROUPS = {  // { CourseCode: { GroupName: { Textbook: [ Cha
   }
 }
 
-// This should be complete for all courses (Finals Fall 2026)
 export const STORAGE_KEY = "SM_Blacklist";

@@ -6,8 +6,8 @@ import { questionKey } from "../lib/helperFunctions";
 const QContext = React.createContext({
   isLoading: false,
   selection: { courseCode: "", chapters: [], mode: "",origins: [], quantity: 0 },
-  questions: [{ CourseCode: "", CourseName: "", Origin: "", Question: "", OptionA: "", OptionB: "", OptionC: "", OptionD: "", OptionE: "", OptionF: "", Answer: "", RelatedTextbook: "", RelatedChapter: "" }],
-  blacklist: [{ CourseCode: "", CourseName: "", Origin: "", Question: "", OptionA: "", OptionB: "", OptionC: "", OptionD: "", OptionE: "", OptionF: "", Answer: "", RelatedTextbook: "", RelatedChapter: "" }],
+  questions: [{ CourseCode: "", CourseName: "", Origin: "", Question: "", OptionA: "", OptionB: "", OptionC: "", OptionD: "", OptionE: "", OptionF: "", Answer: "", RelatedTextbook: "", RelatedChapter: "", Rationale: "" }],
+  blacklist: [{ CourseCode: "", CourseName: "", Origin: "", Question: "", OptionA: "", OptionB: "", OptionC: "", OptionD: "", OptionE: "", OptionF: "", Answer: "", RelatedTextbook: "", RelatedChapter: "", Rationale: "" }],
   setIsLoading: () => {},
   setSelection: () => {},
   setAllQuestions: () => {},
