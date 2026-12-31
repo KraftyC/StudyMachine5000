@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/StudyMachine5000/static/css/main.4739526b.css",
-    "main.js": "/StudyMachine5000/static/js/main.f9b98625.js",
+    "main.css": "/StudyMachine5000/static/css/main.57963d96.css",
+    "main.js": "/StudyMachine5000/static/js/main.fecd6972.js",
     "index.html": "/StudyMachine5000/index.html",
-    "main.4739526b.css.map": "/StudyMachine5000/static/css/main.4739526b.css.map",
-    "main.f9b98625.js.map": "/StudyMachine5000/static/js/main.f9b98625.js.map"
+    "main.57963d96.css.map": "/StudyMachine5000/static/css/main.57963d96.css.map",
+    "main.fecd6972.js.map": "/StudyMachine5000/static/js/main.fecd6972.js.map"
   },
   "entrypoints": [
-    "static/css/main.4739526b.css",
-    "static/js/main.f9b98625.js"
+    "static/css/main.57963d96.css",
+    "static/js/main.fecd6972.js"
   ]
 }
